@@ -136,7 +136,7 @@
   "WR"
  ],
  "collected_at": "2026-11-29T14:00:29+00:00",
- "seats_updated_at": "2026-11-29T22:51:06+00:00",
+ "seats_updated_at": "2026-11-29T23:49:09+00:00",
  "sections": [
   {
    "term": "202620",
@@ -93501,7 +93501,7 @@
    "capacity": 160,
    "enrolled": 160,
    "seats_available": 0,
-   "waitlist_count": 3,
+   "waitlist_count": 4,
    "waitlist_capacity": 10,
    "open": true,
    "attributes": [
@@ -104785,11 +104785,11 @@
    "part_of_term": "1",
    "campus": "Main",
    "capacity": 5,
-   "enrolled": 4,
-   "seats_available": 1,
+   "enrolled": 5,
+   "seats_available": 0,
    "waitlist_count": 0,
    "waitlist_capacity": 0,
-   "open": true,
+   "open": false,
    "attributes": [
     {
      "code": "FNAR",
@@ -111772,11 +111772,11 @@
    "part_of_term": "1",
    "campus": "Main",
    "capacity": 15,
-   "enrolled": 14,
-   "seats_available": 1,
+   "enrolled": 15,
+   "seats_available": 0,
    "waitlist_count": 0,
    "waitlist_capacity": 0,
-   "open": true,
+   "open": false,
    "attributes": [
     {
      "code": "WKIN",
@@ -117961,9 +117961,9 @@
    "part_of_term": "1",
    "campus": "Main",
    "capacity": 40,
-   "enrolled": 39,
-   "seats_available": 1,
-   "waitlist_count": 1,
+   "enrolled": 40,
+   "seats_available": 0,
+   "waitlist_count": 0,
    "waitlist_capacity": 5,
    "open": true,
    "attributes": [
@@ -134708,8 +134708,8 @@
    "part_of_term": "1",
    "campus": "Main",
    "capacity": 6,
-   "enrolled": 4,
-   "seats_available": 2,
+   "enrolled": 3,
+   "seats_available": 3,
    "waitlist_count": 0,
    "waitlist_capacity": 0,
    "open": true,
@@ -155896,11 +155896,11 @@
    "part_of_term": "1",
    "campus": "Main",
    "capacity": 41,
-   "enrolled": 40,
-   "seats_available": 1,
+   "enrolled": 41,
+   "seats_available": 0,
    "waitlist_count": 0,
    "waitlist_capacity": 0,
-   "open": true,
+   "open": false,
    "attributes": [
     {
      "code": "BA01",
@@ -171493,9 +171493,9 @@
    "capacity": 10,
    "enrolled": 10,
    "seats_available": 0,
-   "waitlist_count": 0,
+   "waitlist_count": 1,
    "waitlist_capacity": 1,
-   "open": true,
+   "open": false,
    "attributes": [
     {
      "code": "LIT",
@@ -189033,9 +189033,9 @@
    "capacity": 25,
    "enrolled": 25,
    "seats_available": 0,
-   "waitlist_count": 9,
+   "waitlist_count": 10,
    "waitlist_capacity": 10,
-   "open": true,
+   "open": false,
    "attributes": [
     {
      "code": "WKFP",
@@ -194026,8 +194026,8 @@
    "part_of_term": "1",
    "campus": "Main",
    "capacity": 39,
-   "enrolled": 33,
-   "seats_available": 6,
+   "enrolled": 34,
+   "seats_available": 5,
    "waitlist_count": 0,
    "waitlist_capacity": 0,
    "open": true,
@@ -241602,7 +241602,7 @@
    "capacity": 27,
    "enrolled": 27,
    "seats_available": 0,
-   "waitlist_count": 2,
+   "waitlist_count": 3,
    "waitlist_capacity": 5,
    "open": true,
    "attributes": [
