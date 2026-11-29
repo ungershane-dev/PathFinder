@@ -1,0 +1,12 @@
+# Raw NOVO downloads and local collector output (large; rebuilt by the collector).
+# The site's copy lives in web/data/, which is committed.
+/data/
+collector/data/
+.env*
+__pycache__/
+.DS_Store
+
+# Old experiments, kept locally only
+/_to_delete/
+/probe_output/
+/collect_catalog.py

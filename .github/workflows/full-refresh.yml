@@ -1,0 +1,44 @@
+# Weekly full re-collection (times, rooms, instructors, new or cancelled sections).
+# About 1.5 hours at one request per second. Also runnable by hand from the Actions tab.
+name: Full class refresh
+
+on:
+  schedule:
+    - cron: "17 8 * * 0" # Sundays 08:17 UTC (3:17am Eastern)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: novo-data
+  cancel-in-progress: false
+
+env:
+  TERM_CODE: "202620"
+
+jobs:
+  full:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect all sections
+        run: |
+          python collector/collect_novo.py \
+            --term "$TERM_CODE" \
+            --data-dir /tmp/novo \
+            --all-subjects \
+            --out "web/data/sections_${TERM_CODE}.json"
+      - name: Commit updated data
+        run: |
+          if git diff --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "pathfinder-data-bot"
+          git config user.email "pathfinder-data-bot@users.noreply.github.com"
+          git commit -am "Full class refresh ($(date -u +%Y-%m-%d))"
+          git push
+      - name: Run tests
+        run: python -m unittest collector/test_collect.py

@@ -1,0 +1,44 @@
+# Refreshes seat and waitlist counts from NOVO's public class search.
+# Runs every 30 minutes, but the script only does work when collector/refresh_schedule.json
+# says a refresh is due (every 30 min during registration, otherwise daily).
+# Each refresh is about 100 polite requests (one per second), labeled as PathFinder.
+name: Refresh seats
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: novo-data
+  cancel-in-progress: false
+
+env:
+  TERM_CODE: "202620" # Spring 2027. Change to the new term each semester.
+
+jobs:
+  seats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh seats if due
+        run: |
+          python collector/collect_novo.py --seats-only \
+            --term "$TERM_CODE" \
+            --data-dir /tmp/novo \
+            --out "web/data/sections_${TERM_CODE}.json" \
+            --if-due collector/refresh_schedule.json
+      - name: Commit updated data
+        run: |
+          if git diff --quiet; then echo "No changes"; exit 0; fi
+          git config user.name "pathfinder-data-bot"
+          git config user.email "pathfinder-data-bot@users.noreply.github.com"
+          git commit -am "Refresh seats ($(date -u +%Y-%m-%dT%H:%MZ))"
+          git push

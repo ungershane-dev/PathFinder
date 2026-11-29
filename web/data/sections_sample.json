@@ -1,0 +1,2116 @@
+{
+ "source": "DEV SAMPLE from NOVO probe (50 ECON sections, times for 2)",
+ "term": "202620",
+ "subjects": [
+  "ECON"
+ ],
+ "collected_at": "2026-11-05T01:32:00+00:00",
+ "sections": [
+  {
+   "term": "202620",
+   "crn": "33967",
+   "code": "ECON 10010",
+   "subject": "ECON",
+   "number": "10010",
+   "section": "01",
+   "title": "Principles of Microeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 139,
+   "enrolled": 0,
+   "seats_available": 139,
+   "waitlist_count": 0,
+   "waitlist_capacity": 10,
+   "open": true,
+   "attributes": [
+    {
+     "code": "BA01",
+     "description": "BA01-Sequence 1 Business Class"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFYS",
+     "description": "ZFYS - FYS Bulletin (Admin)"
+    }
+   ],
+   "cross_list": "89",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [
+    {
+     "days": "MW",
+     "start": "0930",
+     "end": "1045",
+     "building": "Snite Research Center",
+     "room": "B009",
+     "type": "Lecture",
+     "start_date": "01/11/2027",
+     "end_date": "04/28/2027"
+    }
+   ],
+   "instructors": [
+    "Doran, Kirk"
+   ],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "33971",
+   "code": "ECON 10010",
+   "subject": "ECON",
+   "number": "10010",
+   "section": "02",
+   "title": "Principles of Microeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 148,
+   "enrolled": 0,
+   "seats_available": 148,
+   "waitlist_count": 0,
+   "waitlist_capacity": 10,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "BA01",
+     "description": "BA01-Sequence 1 Business Class"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFYS",
+     "description": "ZFYS - FYS Bulletin (Admin)"
+    }
+   ],
+   "cross_list": "8E",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "34826",
+   "code": "ECON 10010",
+   "subject": "ECON",
+   "number": "10010",
+   "section": "03",
+   "title": "Principles of Microeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 18,
+   "enrolled": 0,
+   "seats_available": 18,
+   "waitlist_count": 0,
+   "waitlist_capacity": 10,
+   "open": true,
+   "attributes": [
+    {
+     "code": "BA01",
+     "description": "BA01-Sequence 1 Business Class"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFYS",
+     "description": "ZFYS - FYS Bulletin (Admin)"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "00",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "41019",
+   "code": "ECON 10010",
+   "subject": "ECON",
+   "number": "10010",
+   "section": "901",
+   "title": "Principles of Microeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 8,
+   "enrolled": 0,
+   "seats_available": 8,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "BA01",
+     "description": "BA01-Sequence 1 Business Class"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFYS",
+     "description": "ZFYS - FYS Bulletin (Admin)"
+    }
+   ],
+   "cross_list": "89",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "41023",
+   "code": "ECON 10010",
+   "subject": "ECON",
+   "number": "10010",
+   "section": "902",
+   "title": "Principles of Microeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 2,
+   "enrolled": 0,
+   "seats_available": 2,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZFYS",
+     "description": "ZFYS - FYS Bulletin (Admin)"
+    },
+    {
+     "code": "BA01",
+     "description": "BA01-Sequence 1 Business Class"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    }
+   ],
+   "cross_list": "8E",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "41020",
+   "code": "ECON 10010",
+   "subject": "ECON",
+   "number": "10010",
+   "section": "903",
+   "title": "Principles of Microeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 2,
+   "enrolled": 0,
+   "seats_available": 2,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZFYS",
+     "description": "ZFYS - FYS Bulletin (Admin)"
+    },
+    {
+     "code": "BA01",
+     "description": "BA01-Sequence 1 Business Class"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    }
+   ],
+   "cross_list": "00",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "30988",
+   "code": "ECON 10020",
+   "subject": "ECON",
+   "number": "10020",
+   "section": "01",
+   "title": "Principles of Macroeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 68,
+   "enrolled": 0,
+   "seats_available": 68,
+   "waitlist_count": 0,
+   "waitlist_capacity": 10,
+   "open": true,
+   "attributes": [
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFYS",
+     "description": "ZFYS - FYS Bulletin (Admin)"
+    },
+    {
+     "code": "ZIMB",
+     "description": "ZIMB - Instl Method Both (Adm)"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "2K",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "32425",
+   "code": "ECON 10020",
+   "subject": "ECON",
+   "number": "10020",
+   "section": "02",
+   "title": "Principles of Macroeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 68,
+   "enrolled": 0,
+   "seats_available": 68,
+   "waitlist_count": 0,
+   "waitlist_capacity": 10,
+   "open": true,
+   "attributes": [
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFYS",
+     "description": "ZFYS - FYS Bulletin (Admin)"
+    },
+    {
+     "code": "ZIMB",
+     "description": "ZIMB - Instl Method Both (Adm)"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "39",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "39671",
+   "code": "ECON 10020",
+   "subject": "ECON",
+   "number": "10020",
+   "section": "03",
+   "title": "Principles of Macroeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFYS",
+     "description": "ZFYS - FYS Bulletin (Admin)"
+    },
+    {
+     "code": "ZIMB",
+     "description": "ZIMB - Instl Method Both (Adm)"
+    }
+   ],
+   "cross_list": "0EX",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35481",
+   "code": "ECON 10020",
+   "subject": "ECON",
+   "number": "10020",
+   "section": "04",
+   "title": "Principles of Macroeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 10,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFYS",
+     "description": "ZFYS - FYS Bulletin (Admin)"
+    },
+    {
+     "code": "ZIMB",
+     "description": "ZIMB - Instl Method Both (Adm)"
+    }
+   ],
+   "cross_list": "Z5",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "38223",
+   "code": "ECON 13181",
+   "subject": "ECON",
+   "number": "13181",
+   "section": "01",
+   "title": "Social Science University Seminar",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 14,
+   "enrolled": 0,
+   "seats_available": 14,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "USEM",
+     "description": "USEM - University Seminar"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "33968",
+   "code": "ECON 20010",
+   "subject": "ECON",
+   "number": "20010",
+   "section": "01",
+   "title": "Principles of Microeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 50,
+   "enrolled": 0,
+   "seats_available": 50,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "BA01",
+     "description": "BA01-Sequence 1 Business Class"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    }
+   ],
+   "cross_list": "89",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "33972",
+   "code": "ECON 20010",
+   "subject": "ECON",
+   "number": "20010",
+   "section": "02",
+   "title": "Principles of Microeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 50,
+   "enrolled": 0,
+   "seats_available": 50,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "BA01",
+     "description": "BA01-Sequence 1 Business Class"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    }
+   ],
+   "cross_list": "8E",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "34828",
+   "code": "ECON 20010",
+   "subject": "ECON",
+   "number": "20010",
+   "section": "03",
+   "title": "Principles of Microeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 5,
+   "enrolled": 0,
+   "seats_available": 5,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "BA01",
+     "description": "BA01-Sequence 1 Business Class"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "00",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "30989",
+   "code": "ECON 20020",
+   "subject": "ECON",
+   "number": "20020",
+   "section": "01",
+   "title": "Principles of Macroeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 25,
+   "enrolled": 0,
+   "seats_available": 25,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFTY",
+     "description": "ZFTY -FYS Tally Report (Admin)"
+    },
+    {
+     "code": "ZIMB",
+     "description": "ZIMB - Instl Method Both (Adm)"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "2K",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "31168",
+   "code": "ECON 20020",
+   "subject": "ECON",
+   "number": "20020",
+   "section": "02",
+   "title": "Principles of Macroeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 25,
+   "enrolled": 0,
+   "seats_available": 25,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFTY",
+     "description": "ZFTY -FYS Tally Report (Admin)"
+    },
+    {
+     "code": "ZIMB",
+     "description": "ZIMB - Instl Method Both (Adm)"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "39",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "39692",
+   "code": "ECON 20020",
+   "subject": "ECON",
+   "number": "20020",
+   "section": "03",
+   "title": "Principles of Macroeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 5,
+   "enrolled": 0,
+   "seats_available": 5,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFTY",
+     "description": "ZFTY -FYS Tally Report (Admin)"
+    },
+    {
+     "code": "ZIMB",
+     "description": "ZIMB - Instl Method Both (Adm)"
+    }
+   ],
+   "cross_list": "0EX",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35502",
+   "code": "ECON 20020",
+   "subject": "ECON",
+   "number": "20020",
+   "section": "04",
+   "title": "Principles of Macroeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 5,
+   "enrolled": 0,
+   "seats_available": 5,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZFTY",
+     "description": "ZFTY -FYS Tally Report (Admin)"
+    },
+    {
+     "code": "ZIMB",
+     "description": "ZIMB - Instl Method Both (Adm)"
+    }
+   ],
+   "cross_list": "Z5",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "38616",
+   "code": "ECON 24020",
+   "subject": "ECON",
+   "number": "24020",
+   "section": "01",
+   "title": "Principles of Macroeconomics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "STA",
+   "capacity": 10,
+   "enrolled": 0,
+   "seats_available": 10,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZOPM",
+     "description": "ZOPM - Puebla, Mexico (PM)"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZOHT",
+     "description": "ZOHT- Hong Kong, China (HKUST)"
+    },
+    {
+     "code": "ZOIC",
+     "description": "ZOIC-Co. Galway, Ireland (IC)"
+    },
+    {
+     "code": "ZORE",
+     "description": "ZORE - Rome, Italy - UG (RE)"
+    },
+    {
+     "code": "ZOSK",
+     "description": "ZOSK - Seoul, Korea (SK)"
+    },
+    {
+     "code": "ZOSZ",
+     "description": "ZOSZ - Shenzhen, China"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "39672",
+   "code": "ECON 30000",
+   "subject": "ECON",
+   "number": "30000",
+   "section": "01",
+   "title": "Financial Decision Making",
+   "credits": 2,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 200,
+   "enrolled": 0,
+   "seats_available": 200,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [
+    {
+     "days": "MW",
+     "start": "1400",
+     "end": "1450",
+     "building": "DeBartolo Hall",
+     "room": "101",
+     "type": "Lecture",
+     "start_date": "01/11/2027",
+     "end_date": "04/28/2027"
+    }
+   ],
+   "instructors": [
+    "Spence, Forrest"
+   ],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "30944",
+   "code": "ECON 30010",
+   "subject": "ECON",
+   "number": "30010",
+   "section": "01",
+   "title": "Intermediate Economic Theory--Micro",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 60,
+   "enrolled": 0,
+   "seats_available": 60,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ALSS",
+     "description": "ALSS - A & L- Social Science"
+    },
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "WKQR",
+     "description": "WKQR- Core Quantitat Reasoning"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "32135",
+   "code": "ECON 30010",
+   "subject": "ECON",
+   "number": "30010",
+   "section": "02",
+   "title": "Intermediate Economic Theory--Micro",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 60,
+   "enrolled": 0,
+   "seats_available": 60,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ALSS",
+     "description": "ALSS - A & L- Social Science"
+    },
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "WKQR",
+     "description": "WKQR- Core Quantitat Reasoning"
+    },
+    {
+     "code": "WKSS",
+     "description": "WKSS - Core Social Science"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "31387",
+   "code": "ECON 30020",
+   "subject": "ECON",
+   "number": "30020",
+   "section": "01",
+   "title": "Intermediate Economic Theory--Macro",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 75,
+   "enrolled": 0,
+   "seats_available": 75,
+   "waitlist_count": 0,
+   "waitlist_capacity": 10,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ALSS",
+     "description": "ALSS - A & L- Social Science"
+    },
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "WKQR",
+     "description": "WKQR- Core Quantitat Reasoning"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "31773",
+   "code": "ECON 30020",
+   "subject": "ECON",
+   "number": "30020",
+   "section": "02",
+   "title": "Intermediate Economic Theory--Macro",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 75,
+   "enrolled": 0,
+   "seats_available": 75,
+   "waitlist_count": 0,
+   "waitlist_capacity": 10,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ALSS",
+     "description": "ALSS - A & L- Social Science"
+    },
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "WKQR",
+     "description": "WKQR- Core Quantitat Reasoning"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "34317",
+   "code": "ECON 30335",
+   "subject": "ECON",
+   "number": "30335",
+   "section": "01",
+   "title": "Introduction to Linear Regress",
+   "credits": 1,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "Q4",
+   "capacity": 47,
+   "enrolled": 0,
+   "seats_available": 47,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "33600",
+   "code": "ECON 30340",
+   "subject": "ECON",
+   "number": "30340",
+   "section": "01",
+   "title": "Statistics for Economics",
+   "credits": 4,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 79,
+   "enrolled": 0,
+   "seats_available": 79,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "WKQR",
+     "description": "WKQR- Core Quantitat Reasoning"
+    }
+   ],
+   "cross_list": "LP",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35482",
+   "code": "ECON 30341",
+   "subject": "ECON",
+   "number": "30341",
+   "section": "01",
+   "title": "Econometrics",
+   "credits": 4,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 47,
+   "enrolled": 0,
+   "seats_available": 47,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "WKQR",
+     "description": "WKQR- Core Quantitat Reasoning"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35483",
+   "code": "ECON 30341",
+   "subject": "ECON",
+   "number": "30341",
+   "section": "02",
+   "title": "Econometrics",
+   "credits": 4,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 47,
+   "enrolled": 0,
+   "seats_available": 47,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "WKQR",
+     "description": "WKQR- Core Quantitat Reasoning"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "39673",
+   "code": "ECON 30341",
+   "subject": "ECON",
+   "number": "30341",
+   "section": "03",
+   "title": "Econometrics",
+   "credits": 4,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 47,
+   "enrolled": 0,
+   "seats_available": 47,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "WKQR",
+     "description": "WKQR- Core Quantitat Reasoning"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "39674",
+   "code": "ECON 30341",
+   "subject": "ECON",
+   "number": "30341",
+   "section": "04",
+   "title": "Econometrics",
+   "credits": 4,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 47,
+   "enrolled": 0,
+   "seats_available": 47,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "WKQR",
+     "description": "WKQR- Core Quantitat Reasoning"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "39675",
+   "code": "ECON 30354",
+   "subject": "ECON",
+   "number": "30354",
+   "section": "01",
+   "title": "Financial Economics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 47,
+   "enrolled": 0,
+   "seats_available": 47,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "CFEL",
+     "description": "CFEL-ECON Financial Concntratn"
+    },
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "36729",
+   "code": "ECON 30365",
+   "subject": "ECON",
+   "number": "30365",
+   "section": "01",
+   "title": "Money, Banking, & Mortgage Markets",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 36,
+   "enrolled": 0,
+   "seats_available": 36,
+   "waitlist_count": 0,
+   "waitlist_capacity": 10,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "CFEL",
+     "description": "CFEL-ECON Financial Concntratn"
+    },
+    {
+     "code": "MREL",
+     "description": "MREL-Real Estate Minor Electv"
+    },
+    {
+     "code": "MREN",
+     "description": "MREN - Real Estate NonBus Elec"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "36730",
+   "code": "ECON 30365",
+   "subject": "ECON",
+   "number": "30365",
+   "section": "02",
+   "title": "Money, Banking, & Mortgage Markets",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 36,
+   "enrolled": 0,
+   "seats_available": 36,
+   "waitlist_count": 0,
+   "waitlist_capacity": 10,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "CFEL",
+     "description": "CFEL-ECON Financial Concntratn"
+    },
+    {
+     "code": "MREL",
+     "description": "MREL-Real Estate Minor Electv"
+    },
+    {
+     "code": "MREN",
+     "description": "MREN - Real Estate NonBus Elec"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "39676",
+   "code": "ECON 30400",
+   "subject": "ECON",
+   "number": "30400",
+   "section": "01",
+   "title": "Labor Economics",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 45,
+   "enrolled": 0,
+   "seats_available": 45,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    },
+    {
+     "code": "ALSS",
+     "description": "ALSS - A & L- Social Science"
+    },
+    {
+     "code": "EBPA",
+     "description": "EBPA-Evdnc Based Pov Alleviati"
+    }
+   ],
+   "cross_list": "04S",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "33122",
+   "code": "ECON 30433",
+   "subject": "ECON",
+   "number": "30433",
+   "section": "01",
+   "title": "Economics of Immigration",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 39,
+   "enrolled": 0,
+   "seats_available": 39,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ALSS",
+     "description": "ALSS - A & L- Social Science"
+    },
+    {
+     "code": "EBPA",
+     "description": "EBPA-Evdnc Based Pov Alleviati"
+    },
+    {
+     "code": "IBCB",
+     "description": "IBCB - IBC Business"
+    },
+    {
+     "code": "IEEL",
+     "description": "IEEL - IE economics elective"
+    },
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "ZCSC",
+     "description": "ZCSC-Commnty Engagmnt Course"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "E6",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "36732",
+   "code": "ECON 30500",
+   "subject": "ECON",
+   "number": "30500",
+   "section": "01",
+   "title": "The Economics of Poverty",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 47,
+   "enrolled": 0,
+   "seats_available": 47,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "IEEL",
+     "description": "IEEL - IE economics elective"
+    },
+    {
+     "code": "ALSS",
+     "description": "ALSS - A & L- Social Science"
+    },
+    {
+     "code": "CSTE",
+     "description": "CSTE - CST Elective"
+    },
+    {
+     "code": "EBPA",
+     "description": "EBPA-Evdnc Based Pov Alleviati"
+    },
+    {
+     "code": "JUSE",
+     "description": "JUSE - JUS General Electives"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "0DO",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "36731",
+   "code": "ECON 30500",
+   "subject": "ECON",
+   "number": "30500",
+   "section": "02",
+   "title": "The Economics of Poverty",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 40,
+   "enrolled": 0,
+   "seats_available": 40,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "IEEL",
+     "description": "IEEL - IE economics elective"
+    },
+    {
+     "code": "ALSS",
+     "description": "ALSS - A & L- Social Science"
+    },
+    {
+     "code": "CSTE",
+     "description": "CSTE - CST Elective"
+    },
+    {
+     "code": "EBPA",
+     "description": "EBPA-Evdnc Based Pov Alleviati"
+    },
+    {
+     "code": "JUSE",
+     "description": "JUSE - JUS General Electives"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "02G",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "40574",
+   "code": "ECON 30500",
+   "subject": "ECON",
+   "number": "30500",
+   "section": "03",
+   "title": "The Economics of Poverty",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 2,
+   "enrolled": 0,
+   "seats_available": 2,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "ALSS",
+     "description": "ALSS - A & L- Social Science"
+    },
+    {
+     "code": "EBPA",
+     "description": "EBPA-Evdnc Based Pov Alleviati"
+    },
+    {
+     "code": "IEEL",
+     "description": "IEEL - IE economics elective"
+    },
+    {
+     "code": "JUSE",
+     "description": "JUSE - JUS General Electives"
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "02G",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "39677",
+   "code": "ECON 30501",
+   "subject": "ECON",
+   "number": "30501",
+   "section": "01",
+   "title": "Evidence Based Poverty Alleviation Enriching Experience",
+   "credits": 1,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 40,
+   "enrolled": 0,
+   "seats_available": 40,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "EBPA",
+     "description": "EBPA-Evdnc Based Pov Alleviati"
+    }
+   ],
+   "cross_list": "0DC",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35484",
+   "code": "ECON 30532",
+   "subject": "ECON",
+   "number": "30532",
+   "section": "01",
+   "title": "Economics of Housing",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 44,
+   "enrolled": 0,
+   "seats_available": 44,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "CSTE",
+     "description": "CSTE - CST Elective"
+    },
+    {
+     "code": "EBPA",
+     "description": "EBPA-Evdnc Based Pov Alleviati"
+    },
+    {
+     "code": "JUSE",
+     "description": "JUSE - JUS General Electives"
+    },
+    {
+     "code": "MREL",
+     "description": "MREL-Real Estate Minor Electv"
+    },
+    {
+     "code": "MREN",
+     "description": "MREN - Real Estate NonBus Elec"
+    },
+    {
+     "code": "PSIM",
+     "description": "PSIM - Poverty Studies Elect."
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": "08Y",
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35485",
+   "code": "ECON 30532",
+   "subject": "ECON",
+   "number": "30532",
+   "section": "02",
+   "title": "Economics of Housing",
+   "credits": 3,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 47,
+   "enrolled": 0,
+   "seats_available": 47,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    },
+    {
+     "code": "CSTE",
+     "description": "CSTE - CST Elective"
+    },
+    {
+     "code": "EBPA",
+     "description": "EBPA-Evdnc Based Pov Alleviati"
+    },
+    {
+     "code": "JUSE",
+     "description": "JUSE - JUS General Electives"
+    },
+    {
+     "code": "MREL",
+     "description": "MREL-Real Estate Minor Electv"
+    },
+    {
+     "code": "MREN",
+     "description": "MREN - Real Estate NonBus Elec"
+    },
+    {
+     "code": "PSIM",
+     "description": "PSIM - Poverty Studies Elect."
+    },
+    {
+     "code": "ZTST",
+     "description": "ZTST - Final exam"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "33599",
+   "code": "ECON 32340",
+   "subject": "ECON",
+   "number": "32340",
+   "section": "01",
+   "title": "Stats for Economics Tutorial",
+   "credits": 0,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "BAMC",
+     "description": "BAMC-Major-lvl business course"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "33598",
+   "code": "ECON 32340",
+   "subject": "ECON",
+   "number": "32340",
+   "section": "02",
+   "title": "Stats for Economics Tutorial",
+   "credits": 0,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "BAMC",
+     "description": "BAMC-Major-lvl business course"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35486",
+   "code": "ECON 32340",
+   "subject": "ECON",
+   "number": "32340",
+   "section": "03",
+   "title": "Stats for Economics Tutorial",
+   "credits": 0,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "BAMC",
+     "description": "BAMC-Major-lvl business course"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35487",
+   "code": "ECON 32340",
+   "subject": "ECON",
+   "number": "32340",
+   "section": "04",
+   "title": "Stats for Economics Tutorial",
+   "credits": 0,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "BAMC",
+     "description": "BAMC-Major-lvl business course"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35488",
+   "code": "ECON 32341",
+   "subject": "ECON",
+   "number": "32341",
+   "section": "01",
+   "title": "Econometrics Tutorial",
+   "credits": 0,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35489",
+   "code": "ECON 32341",
+   "subject": "ECON",
+   "number": "32341",
+   "section": "02",
+   "title": "Econometrics Tutorial",
+   "credits": 0,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35490",
+   "code": "ECON 32341",
+   "subject": "ECON",
+   "number": "32341",
+   "section": "03",
+   "title": "Econometrics Tutorial",
+   "credits": 0,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "35491",
+   "code": "ECON 32341",
+   "subject": "ECON",
+   "number": "32341",
+   "section": "04",
+   "title": "Econometrics Tutorial",
+   "credits": 0,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 5,
+   "open": true,
+   "attributes": [
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  },
+  {
+   "term": "202620",
+   "crn": "38340",
+   "code": "ECON 32341",
+   "subject": "ECON",
+   "number": "32341",
+   "section": "05",
+   "title": "Econometrics Tutorial",
+   "credits": 0,
+   "credits_max": null,
+   "schedule_type": "Class",
+   "instruction_method": "In-Person or Hybrid",
+   "part_of_term": "1",
+   "capacity": 20,
+   "enrolled": 0,
+   "seats_available": 20,
+   "waitlist_count": 0,
+   "waitlist_capacity": 0,
+   "open": true,
+   "attributes": [
+    {
+     "code": "MPPE",
+     "description": "MPPE -Minor in Phil, Pol &Econ"
+    }
+   ],
+   "cross_list": null,
+   "linked": false,
+   "link_identifier": null,
+   "meetings": [],
+   "instructors": [],
+   "restrictions": ""
+  }
+ ],
+ "courses": {}
+}

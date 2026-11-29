@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f6f7f9;
+  --color-ink: #1c2632;
+  --color-muted: #667180;
+  --color-line: #d9dee5;
+  --color-lake: #1f6a73;
+  --color-lake-dark: #17535a;
+  --color-lake-soft: #e3f0f1;
+  --color-mark: #ffe36e;
+  --color-warn: #a4461f;
+  --font-sans: "Public Sans Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Highlighter: the one bold device in the design */
+.mark {
+  background: linear-gradient(to bottom, transparent 12%, var(--color-mark) 12%, var(--color-mark) 88%, transparent 88%);
+  padding: 0 0.2em;
+  border-radius: 2px;
+}
+
+:focus-visible:not(textarea) {
+  outline: 2px solid var(--color-lake);
+  outline-offset: 2px;
+}
+
+/* Draws the eye to a freshly-arrived reply, even if the student is scrolled elsewhere */
+@keyframes reply-arrive {
+  from {
+    background: var(--color-mark);
+  }
+  to {
+    background: transparent;
+  }
+}
+.reply-arrive {
+  animation: reply-arrive 1.6s ease-out;
+  border-radius: 6px;
+}
+
+/* Lock: snaps shut with a small pop */
+@keyframes lock-pop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.28); }
+  100% { transform: scale(1); }
+}
+.lock-pop {
+  animation: lock-pop 260ms cubic-bezier(0.3, 0.7, 0.4, 1.4);
+}
+
+/* A freshly shuffled-in class settles into its card */
+@keyframes card-swap {
+  from { opacity: 0.25; transform: translateY(5px); }
+  to { opacity: 1; transform: none; }
+}
+.card-swap {
+  animation: card-swap 240ms ease-out;
+}
+
+/* Week-view details pop-up */
+@keyframes popup-arrive {
+  from { opacity: 0; transform: translateY(3px); }
+  to { opacity: 1; }
+}
+.popup-arrive {
+  animation: popup-arrive 120ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

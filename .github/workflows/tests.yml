@@ -1,0 +1,44 @@
+# Runs every test on each code change, so the badge in the README shows whether everything passes.
+# Seat-data refreshes (web/data only) don't trigger it.
+name: Tests
+
+on:
+  push:
+    paths-ignore:
+      - "web/data/**"
+      - "**.md"
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  website:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - name: Tests (schedule building, lock and shuffle stress test, parsing, eligibility)
+        run: npx vitest run
+      - name: Type check
+        run: npx tsc --noEmit
+      - name: Lint
+        run: npx eslint src
+
+  collector:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collector tests
+        run: python -m unittest collector/test_collect.py collector/test_programs.py

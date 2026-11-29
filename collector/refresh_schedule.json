@@ -1,0 +1,8 @@
+{
+  "_about": "How often the scheduled job refreshes seat counts. Outside these windows it refreshes once a day. Dates are UTC days; source: registrar.nd.edu registration timeline and academic calendar.",
+  "default_every_minutes": 1440,
+  "windows": [
+    { "name": "Spring 2027 registration", "start": "2026-11-14", "end": "2026-12-03", "every_minutes": 30 },
+    { "name": "Spring 2027 add/drop", "start": "2027-01-04", "end": "2027-01-20", "every_minutes": 60 }
+  ]
+}
