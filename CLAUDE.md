@@ -1,6 +1,6 @@
 # PathFinder
 
-A free, public course-planning site for Notre Dame students, built by Shane Unger (ND sophomore; FTT major, Econ, Computing & Digital Technologies minor). Claude does most of the coding. Shane is new to coding, so explain steps in plain words, say what a command does before asking him to run it, and avoid jargon.
+A free, public course-planning site for Notre Dame students, built by Shane Unger (ND sophomore; Film, Television & Theatre and Economics majors, Computing & Digital Technologies minor). Claude does most of the coding. Shane is new to coding, so explain steps in plain words, say what a command does before asking him to run it, and avoid jargon.
 
 ## The idea
 Students brain-dump what they need into one big text box ("later classes, two econ electives, one FTT class and a theology"). PathFinder returns conflict-free schedule options. Every change happens by typing in the chat ("I don't want Labor Economics", "no Fridays"). Each class has a big **Add to PATH plan** button (deep link into PATH) and a RateMyProfessors link. **The design goal is extreme simplicity: it must feel easier than PATH, never busier.** No filter panels, checkboxes, chips or instruction paragraphs.
