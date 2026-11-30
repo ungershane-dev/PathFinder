@@ -136,7 +136,7 @@
   "WR"
  ],
  "collected_at": "2026-11-29T14:00:29+00:00",
- "seats_updated_at": "2026-11-29T23:49:09+00:00",
+ "seats_updated_at": "2026-11-30T01:15:48+00:00",
  "sections": [
   {
    "term": "202620",
@@ -76138,8 +76138,8 @@
    "part_of_term": "1",
    "campus": "Main",
    "capacity": 15,
-   "enrolled": 10,
-   "seats_available": 5,
+   "enrolled": 11,
+   "seats_available": 4,
    "waitlist_count": 0,
    "waitlist_capacity": 0,
    "open": true,
@@ -95111,7 +95111,7 @@
    "capacity": 40,
    "enrolled": 40,
    "seats_available": 0,
-   "waitlist_count": 0,
+   "waitlist_count": 1,
    "waitlist_capacity": 10,
    "open": true,
    "attributes": [
@@ -134216,11 +134216,11 @@
    "part_of_term": "1",
    "campus": "Main",
    "capacity": 3,
-   "enrolled": 3,
-   "seats_available": 0,
+   "enrolled": 2,
+   "seats_available": 1,
    "waitlist_count": 0,
    "waitlist_capacity": 0,
-   "open": false,
+   "open": true,
    "attributes": [
     {
      "code": "WKSS",
@@ -194176,11 +194176,11 @@
    "part_of_term": "1",
    "campus": "Main",
    "capacity": 91,
-   "enrolled": 91,
-   "seats_available": 0,
+   "enrolled": 90,
+   "seats_available": 1,
    "waitlist_count": 0,
    "waitlist_capacity": 0,
-   "open": false,
+   "open": true,
    "attributes": [
     {
      "code": "WKST",
@@ -246090,8 +246090,8 @@
    "part_of_term": "1",
    "campus": "Main",
    "capacity": 34,
-   "enrolled": 33,
-   "seats_available": 1,
+   "enrolled": 34,
+   "seats_available": 0,
    "waitlist_count": 0,
    "waitlist_capacity": 5,
    "open": true,
